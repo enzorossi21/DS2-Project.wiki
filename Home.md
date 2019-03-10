@@ -19,3 +19,5 @@
 ![](https://raw.githubusercontent.com/enzorossi21/DS2-Project/master/Caso%20de%20Uso.jpeg)
 
 **Diagrama de Classes:**
+
+https://raw.githubusercontent.com/enzorossi21/DS2-Project/master/Diagrama%20de%20Classe.jpeg
