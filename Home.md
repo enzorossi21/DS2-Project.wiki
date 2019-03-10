@@ -15,6 +15,7 @@
 * Pagar os fornecedores de serviço;
 
 **Diagrama de Caso de Uso:**
-![](DS2-Project/Caso de Uso.jpeg)
+
+![](https://raw.githubusercontent.com/enzorossi21/DS2-Project/master/Caso%20de%20Uso.jpeg)
 
 **Diagrama de Classes:**
