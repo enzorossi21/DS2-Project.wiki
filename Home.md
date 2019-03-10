@@ -1,8 +1,8 @@
-Objetivos:
+**Objetivos:**
 
-Intermediar o prestador de serviço e o cliente.
+**Intermediar o prestador de serviço e o cliente.**
 
-Principais Funcionalidades:
+**Principais Funcionalidades:**
 * Oferecer o serviço;
 * Negociar o serviço;
 * Procurar fornecedores de serviço;
@@ -14,7 +14,6 @@ Principais Funcionalidades:
 * Emitir nota fiscal;
 * Pagar os fornecedores de serviço;
 
-Diagrama de Caso de Uso:
+**Diagrama de Caso de Uso:**
 
-
-Diagrama de Classes:
+**Diagrama de Classes:**
