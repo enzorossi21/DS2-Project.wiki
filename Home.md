@@ -12,7 +12,8 @@ Principais Funcionalidades
 - Emitir nota fiscal;
 - Pagar as fornecedoras.
 
-Diagrama de Caso de Uso
+**1) Afiliação de Cliente (criação de conta para cliente)**
 
-Diagrama de Classes de Domínio
+**2) Afilicação de Prestador de Serviço ( Criação de conta para prestador de serviço)**
 
+**3) Elaboração de Proposta de Orçamento para Cliente**
