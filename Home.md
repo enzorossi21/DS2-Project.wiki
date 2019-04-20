@@ -1,23 +1,17 @@
-**Objetivos:**
+Objetivo do Projeto
 
-**Intermediar o prestador de serviço e o cliente.**
+O Projeto Home Beauty tem como principal objetivo agenciar manicures, cabeleireiros e designer de sobrancelhas para prestar serviços na casa de nossas clientes que buscam economizar tempo e ter mais comodidade no seu dia a dia.
 
-**Principais Funcionalidades:**
-* Oferecer o serviço;
-* Negociar o serviço;
-* Procurar fornecedores de serviço;
-* Selecionar fornecedores de serviço;
-* Contratar fornecedores de serviço;
-* Planejar serviço;
-* Monitorar execução dos serviços específicos;
-* Avisar ao cliente do andamento do serviço;
-* Emitir nota fiscal;
-* Pagar os fornecedores de serviço;
+Principais Funcionalidades
+É possível em nossa aplicação:
+- Oferecer o serviço de delivery;
+- Procurar profissionais;
+- Selecionar o prestador;
+- Agendar um horário;
+- A cliente pagar o serviço;
+- Emitir nota fiscal;
+- Pagar as fornecedoras.
+Diagrama de Caso de Uso
 
-**Diagrama de Caso de Uso:**
+Diagrama de Classes de Domínio
 
-![](https://raw.githubusercontent.com/enzorossi21/DS2-Project/master/Caso%20de%20Uso.jpeg)
-
-**Diagrama de Classes:**
-
-![](https://raw.githubusercontent.com/enzorossi21/DS2-Project/master/Diagrama%20de%20Classe.jpeg)
