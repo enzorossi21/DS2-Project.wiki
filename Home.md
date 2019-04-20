@@ -11,6 +11,7 @@ Principais Funcionalidades
 - A cliente pagar o serviço;
 - Emitir nota fiscal;
 - Pagar as fornecedoras.
+
 Diagrama de Caso de Uso
 
 Diagrama de Classes de Domínio
