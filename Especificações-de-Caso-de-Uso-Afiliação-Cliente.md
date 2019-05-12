@@ -1,4 +1,4 @@
-![] (link)
+![](https://github.com/enzorossi21/DS2-Project/blob/master/Caso-de-Uso---Cliente_Afiliacao.jpg)
 
 # Regras de Negócio
 **Número** | **Regra de negócio**
