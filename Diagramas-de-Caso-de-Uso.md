@@ -1,5 +1,3 @@
-# Diagrama de Caso de Uso
-
 ## Análise de Requisitos Funcionais
 Para este projeto foi proposto o cenário descrito abaixo.
 ### 1.1 Usuária
