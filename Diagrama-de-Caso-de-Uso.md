@@ -1,4 +1,4 @@
-![](https://github.com/enzorossi21/DS2-Project/blob/master/CasoDeUso_Home-Beauty.jpg)
+![](https://github.com/enzorossi21/DS2-Project/blob/master/Caso-de-Uso---Geral.jpg)
 
 
 
