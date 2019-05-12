@@ -1,20 +1,33 @@
-![](https://github.com/enzorossi21/DS2-Project/blob/master/3.png)
+![] (link)
 
-**Objetivo:** Cliente solicita um orçamento.</br>
-**Requisitos:** Ter realizado o cadastro.</br>
-**Atores:** Cliente </br></br>
+# Regras de Negócio
+**Número** | **Regra de negócio**
+---------- | ------------
+RNA01 | Apenas para clientes que tenham validado a conta.
+RNA02 | Apenas para prestadores que tenham validado o cadastro.
+RNA03 | Deve ser cadastrada no mínimo uma conta bancária.
 
-**Fluxo Principal:**</br>
-1. O cliente acessa e efetua o login.</br>
-2. O cliente escolhe qual tipo de serviço deseja: designer de sobrancelhas, cabeleireiro ou manicure.</br>
-3. O cliente escolhe o prestador de serviços.</br>
-4. O cliente solicita um agendamento.</br>
-5. O cliente solicita a forma de pagamento.</br></br>
+# Caso de Uso: Prestador Solicita Afiliação
+&nbsp; | &nbsp;
+---------- | ------------
+**Sumário** | Novo agendamento
+**Ator Principal** | Cliente
+**Ator Secundário** | Prestador
+**Regras de negócio**| RNA01, RNA02, RNA03.
+**Precondições** | Cliente e Prestador devidamente cadastrados no Aplicativo Home Beauty
 
-**Fluxo Alternativo:**</br>
-4.1 Não há horários vagos para o dia solicitado.</br>
-4.2 O sistema apresenta 3 opções de datas mais próximas.</br>
-4.3 O cliente solicita uma nova data.</br></br>
-**Fluxo de Exceção**</br>
-1.1 O cliente digita uma senha incorreta, o sistema envia uma nova senha.
-
+## Fluxo Principal 
+Ações do  Ator | Ações do Sistema
+--------- | ---------
+1- O cliente solicita qual tipo de serviço deseja fazer, o dia da semana e a faixa de horário. | 2- Sistema exibe na tela os horários e prestadores disponíveis. 
+3- O cliente seleciona o horário e o prestador. |   4- O Sistema encaminha para o prestador escolhido.
+5- O Prestador aceita o serviço. | 6- Sistema marca nas agendas tanto do cliente, do prestador e na sua base, o dia e horário planejado para aquele prestador não ter duplicidade de tarefas. <br /> 7- O Sistema envia uma mensagem ao prestador e ao cliente um número de voucher para o pagamento.
+## Fluxo Alternativo
+### Não há agendamentos no dia e/ou horário solicitado pelo cliente
+Ações do  Ator | Ações do Sistema
+--------- | ---------
+&nbsp; | 2- O Sistema mostra que não há agendamento no dia e/ou horário solicitado. <br /> 3- O Sistema exibe datas e horários mais próximos como sugestão.
+### Prestador não aceita o serviço
+Ações do  Ator | Ações do Sistema
+--------- | ---------
+&nbsp; | 6- O Sistema mostra novamente o calendário ao cliente que deve fazer uma nova solicitação.
