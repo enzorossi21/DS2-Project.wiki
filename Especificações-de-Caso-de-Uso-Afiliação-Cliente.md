@@ -1,5 +1,3 @@
-# Caso de Uso – Afiliação 
-
 ![] (link)
 
 # Regras de Negócio
