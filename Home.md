@@ -11,4 +11,3 @@ O Projeto Home Beauty tem como principal objetivo agenciar manicures, cabeleirei
 - A cliente pagar o serviço;
 - Emitir nota fiscal;
 - Pagar as fornecedoras.
-
