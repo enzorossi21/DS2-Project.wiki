@@ -1,8 +1,8 @@
-Objetivo do Projeto
+# Objetivo do Projeto
 
 O Projeto Home Beauty tem como principal objetivo agenciar manicures, cabeleireiros e designer de sobrancelhas para prestar serviços na casa de nossas clientes que buscam economizar tempo e ter mais comodidade no seu dia a dia.
 
-Principais Funcionalidades
+# Principais Funcionalidades
 É possível em nossa aplicação:
 - Oferecer o serviço de delivery;
 - Procurar profissionais;
